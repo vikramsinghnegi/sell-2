@@ -1,0 +1,29 @@
+{
+  "name": "pdf-seller-backend",
+  "version": "1.0.0",
+  "description": "Backend for PDF selling website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "googleapis": "^120.0.0",
+    "mongoose": "^7.8.7",
+    "nodemailer": "^7.0.10",
+    "razorpay": "^2.9.6",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
